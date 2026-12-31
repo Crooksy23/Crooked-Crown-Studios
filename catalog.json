@@ -36,6 +36,27 @@
       "entry": "Hearth and Hollow/resources/app/index.html",
       "runs": "web",
       "updatedAt": 1798753364206
+    },
+    {
+      "id": "blacken-vale-windows",
+      "log": [
+        {
+          "build": 1,
+          "notes": "first playable version",
+          "at": 1798756572633
+        }
+      ],
+      "name": "Blacken-Vale-Windows",
+      "description": "bannerlord inspired game is ass rn",
+      "live": false,
+      "cover": "covers/blacken-vale-windows-myc57n1b.jpg",
+      "build": 1,
+      "asset": "blacken-vale-windows.1.myc57n1b.zip",
+      "sha256": "73cd1fa4280cf9e62da30b77cf9b63f497baf17ed5d65cad710efe4bdd7095b4",
+      "size": 153849455,
+      "entry": "Blacken Vale/Blacken Vale.exe",
+      "runs": "win32",
+      "updatedAt": 1798756572633
     }
   ],
   "posts": [
