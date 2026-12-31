@@ -5,6 +5,11 @@
       "id": "hearth-and-hollow-v0-981-no-bugs",
       "log": [
         {
+          "build": 3,
+          "notes": "v0.991 hardcore update, balancing of races, fixed more texture errors",
+          "at": 1798707576562
+        },
+        {
           "build": 2,
           "notes": "fixed beard bug, new animation for rares, fix some texture problems",
           "at": 1798700766654
@@ -15,17 +20,17 @@
           "at": 1798698894428
         }
       ],
-      "name": "Hearth and Hollow v0.99 graphics update",
+      "name": "Hearth and Hollow v0.991",
       "description": "Adventure guild sim",
       "live": true,
       "cover": "covers/hearth-and-hollow-v0-981-no-bugs-myb7zigd.jpg",
-      "build": 2,
-      "asset": "hearth-and-hollow-v0-981-no-bugs.2.myb7zigd.zip",
-      "sha256": "e5229240b0ab70c17b9bffcaae61639ae862e8f4e9a070c8e768eb6ef91224cf",
-      "size": 149839718,
+      "build": 3,
+      "asset": "hearth-and-hollow-v0-981-no-bugs.3.mybc1d64.zip",
+      "sha256": "d7870d95c590efda21940816bdfe799e8eb15a7ed415279220eb54a04e550645",
+      "size": 149860706,
       "entry": "Hearth and Hollow/resources/app/index.html",
       "runs": "web",
-      "updatedAt": 1798700766654
+      "updatedAt": 1798707576562
     }
   ],
   "posts": [
