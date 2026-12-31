@@ -1,6 +1,28 @@
 {
   "name": "Crooked Crown Studios",
-  "games": [],
+  "games": [
+    {
+      "id": "hearth-and-hollow-v0-981-no-bugs",
+      "log": [
+        {
+          "build": 1,
+          "notes": "v.981",
+          "at": 1798698894428
+        }
+      ],
+      "name": "Hearth and Hollow v0.981 no bugs",
+      "description": "Adventure guild sim",
+      "live": false,
+      "cover": "covers/hearth-and-hollow-v0-981-no-bugs-myb6velm.jpg",
+      "build": 1,
+      "asset": "hearth-and-hollow-v0-981-no-bugs.1.myb6velm.zip",
+      "sha256": "20251dc57d54a49ac7668b81e7b03a460dad89fd8376204df3e34c0641ca4e93",
+      "size": 149764769,
+      "entry": "Hearth and Hollow/resources/app/index.html",
+      "runs": "web",
+      "updatedAt": 1798698894428
+    }
+  ],
   "posts": [
     {
       "id": "4c50e8d79b9d",
