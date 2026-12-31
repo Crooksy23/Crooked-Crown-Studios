@@ -5,6 +5,11 @@
       "id": "hearth-and-hollow-v0-981-no-bugs",
       "log": [
         {
+          "build": 4,
+          "notes": "endless dungeon with leaderboard, model fixes, lots of balance changes, increase play through time to about 670 days on normal to 770 on hardcore",
+          "at": 1798753364206
+        },
+        {
           "build": 3,
           "notes": "v0.991 hardcore update, balancing of races, fixed more texture errors",
           "at": 1798707576562
@@ -24,13 +29,13 @@
       "description": "Adventure guild sim",
       "live": true,
       "cover": "covers/hearth-and-hollow-v0-981-no-bugs-myb7zigd.jpg",
-      "build": 3,
-      "asset": "hearth-and-hollow-v0-981-no-bugs.3.mybc1d64.zip",
-      "sha256": "d7870d95c590efda21940816bdfe799e8eb15a7ed415279220eb54a04e550645",
-      "size": 149860706,
+      "build": 4,
+      "asset": "hearth-and-hollow-v0-981-no-bugs.4.myc3aq4h.zip",
+      "sha256": "eff43a6086d4c7762dd24dcf6e0a77328728126c8046ab3e9888553921da6460",
+      "size": 149893402,
       "entry": "Hearth and Hollow/resources/app/index.html",
       "runs": "web",
-      "updatedAt": 1798707576562
+      "updatedAt": 1798753364206
     }
   ],
   "posts": [
