@@ -57,6 +57,27 @@
       "entry": "Blacken Vale/Blacken Vale.exe",
       "runs": "win32",
       "updatedAt": 1798756572633
+    },
+    {
+      "id": "project-rise",
+      "log": [
+        {
+          "build": 1,
+          "notes": "Alpha V: 0.0.1:This is the first playable and balanced version so everything you see is STC as time goes on. Enjoy!",
+          "at": 1798845277124
+        }
+      ],
+      "name": "Project: Rise",
+      "description": "Project: Rise is a W.I.P anime/fantasy inspired life-sim RPG with turn based combat. You begin your training at 8 to become the strongest, will you be the one that saves the day or end it?",
+      "live": false,
+      "cover": "covers/project-rise-mydm0y6b.jpg",
+      "build": 1,
+      "asset": "project-rise.1.mydm0y6b.zip",
+      "sha256": "a3122ed93b740c0e577b9f0ad0e96eeee90e3b5c3d936a88d98e3fe609aac8d0",
+      "size": 39437654,
+      "entry": "ProjectRise.exe",
+      "runs": "win32",
+      "updatedAt": 1798845277124
     }
   ],
   "posts": [
