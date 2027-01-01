@@ -57,27 +57,6 @@
       "entry": "Blacken Vale/Blacken Vale.exe",
       "runs": "win32",
       "updatedAt": 1798756572633
-    },
-    {
-      "id": "project-rise",
-      "log": [
-        {
-          "build": 1,
-          "notes": "Alpha V:0.0.1: This is the games very first playable and balanced demo so how it currently looks and plays will change and improve as time goes on, Enjoy!",
-          "at": 1798844599828
-        }
-      ],
-      "name": "Project: Rise",
-      "description": "Brought to you by Yarticle6Studios! Rise is a W.I.P Life-sim RPG with turn-based combat set in a martial arts fantasy world.  Will you make the right choices to become the strongest or will you die and be forgotten?",
-      "live": false,
-      "cover": "covers/project-rise-mydlmc80.jpg",
-      "build": 1,
-      "asset": "project-rise.1.mydlmc80.zip",
-      "sha256": "a3122ed93b740c0e577b9f0ad0e96eeee90e3b5c3d936a88d98e3fe609aac8d0",
-      "size": 39437654,
-      "entry": "ProjectRise.exe",
-      "runs": "win32",
-      "updatedAt": 1798844599828
     }
   ],
   "posts": [
