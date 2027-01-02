@@ -62,6 +62,11 @@
       "id": "project-rise",
       "log": [
         {
+          "build": 2,
+          "notes": "Alpha V: 0.0.2: Hotfixes and added game icon.",
+          "at": 1798848684364
+        },
+        {
           "build": 1,
           "notes": "Alpha V: 0.0.1:This is the first playable and balanced version so everything you see is STC as time goes on. Enjoy!",
           "at": 1798845277124
@@ -71,13 +76,13 @@
       "description": "Project: Rise is a W.I.P anime/fantasy inspired life-sim RPG with turn based combat. You begin your training at 8 to become the strongest, will you be the one that saves the day or end it?",
       "live": false,
       "cover": "covers/project-rise-mydm0y6b.jpg",
-      "build": 1,
-      "asset": "project-rise.1.mydm0y6b.zip",
-      "sha256": "a3122ed93b740c0e577b9f0ad0e96eeee90e3b5c3d936a88d98e3fe609aac8d0",
-      "size": 39437654,
+      "build": 2,
+      "asset": "project-rise.2.mydo1rlh.zip",
+      "sha256": "121c4cde06bd60b5c9badbbc6d32f9fb4a82356e770ed1abbde1c06bd5a52f54",
+      "size": 40054800,
       "entry": "ProjectRise.exe",
       "runs": "win32",
-      "updatedAt": 1798845277124
+      "updatedAt": 1798848684364
     }
   ],
   "posts": [
